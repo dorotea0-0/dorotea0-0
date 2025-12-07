@@ -35,7 +35,7 @@ Bachelor’s Degree in Software Development
 ## Projects
 
 All my academic and personal projects are available in my public repository:  
-🔗 [github.com/dorotea0_0/Study](https://github.com/dorotea0_0/Study)
+🔗 [github.com/dorotea0_0/Study](https://github.com/dorotea0-0/Study)
 
 ---
 
